@@ -4,9 +4,9 @@
   "description": "",
   "main": "src/server.ts",
   "scripts": {
-    "dev": "ts-node-dev --rs --poll src/server.ts ",
-    "build": "tsc",
-    "start": "node ./dist/server.js"
+    "dev": "node init && ts-node-dev --rs --poll src/server.ts ",
+    "build": "node init && tsc",
+    "start": "node init && node ./dist/server.js"
   },
   "keywords": [],
   "author": "",
@@ -34,6 +34,7 @@
     "http-status": "^1.7.4",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.3.4",
+    "node-fetch": "^3.3.2",
     "zod": "^3.23.8"
   }
 }
